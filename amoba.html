@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="./amoba.js" defer></script>
+    <link rel="stylesheet" href="./amoba.css">
+</head>
+<body>
+    <h1>Amőba</h1>
+    <div class="row">
+      <span id="pillState" class="pill warn">Nincs játék</span>
+      <span class="muted">uid:</span><code id="uid">-</code>
+      <span class="muted">gameId:</span><code id="gameId">-</code>
+      <span class="muted">jel:</span><code id="sym">-</code>
+    </div>
+    <label>Név:</label>
+    <input id="name" placeholder="pl. Attila" />
+    <button id="btnJoin">Join</button>
+    <button id="btnReset" title="Kliens állapot törlése">Reset kliens</button>
+    <div id="statusText" class="muted">Csatlakozz Join-nal.</div>
+    <div class="board" id="board"></div>
+</body>
+</html>
